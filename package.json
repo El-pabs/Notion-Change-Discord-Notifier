@@ -1,0 +1,36 @@
+{
+  "name": "notion-discord-notifications",
+  "version": "1.0.0",
+  "description": "Monitor Notion database changes and notify Discord with smart diff context",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "notion",
+    "discord",
+    "webhook",
+    "notifications",
+    "diff",
+    "automation",
+    "github-actions"
+  ],
+  "author": "Open Source Contributors",
+  "license": "MIT",
+  "dependencies": {
+    "@notionhq/client": "^2.2.14",
+    "axios": "^1.6.7",
+    "diff": "^5.1.0",
+    "form-data": "^4.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/notion-discord-notifications.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/notion-discord-notifications/issues"
+  },
+  "homepage": "https://github.com/yourusername/notion-discord-notifications#readme"
+}
